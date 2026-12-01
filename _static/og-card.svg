@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="LLM Atlas: A Guide to Large Language Models">
+  <!-- Link-preview card. Source for og-card.png (1200x630); re-export after editing. -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#1f4e79"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <!-- attention-style token links -->
+  <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" fill="none">
+    <path d="M800 470 Q 870 380 940 470"/>
+    <path d="M800 470 Q 935 320 1070 470"/>
+    <path d="M870 470 Q 970 360 1070 470"/>
+    <path d="M940 470 Q 1005 410 1070 470"/>
+  </g>
+  <g fill="#ffffff">
+    <rect x="780" y="470" width="40" height="40" rx="6"/>
+    <rect x="850" y="470" width="40" height="40" rx="6" fill-opacity="0.7"/>
+    <rect x="920" y="470" width="40" height="40" rx="6" fill-opacity="0.85"/>
+    <rect x="985" y="470" width="40" height="40" rx="6" fill-opacity="0.55"/>
+    <rect x="1050" y="470" width="40" height="40" rx="6"/>
+  </g>
+  <text x="80" y="230" font-family="Georgia, serif" font-size="110" fill="#ffffff">LLM Atlas</text>
+  <text x="84" y="300" font-family="Georgia, serif" font-size="40" fill="#ffffff" fill-opacity="0.9">A Guide to Large Language Models</text>
+  <rect x="84" y="336" width="80" height="4" fill="#ffffff" fill-opacity="0.7"/>
+  <text x="84" y="396" font-family="Georgia, serif" font-size="28" fill="#ffffff" fill-opacity="0.8">Tokenization, attention, transformers and training,</text>
+  <text x="84" y="436" font-family="Georgia, serif" font-size="28" fill="#ffffff" fill-opacity="0.8">with runnable PyTorch notebooks</text>
+  <text x="84" y="560" font-family="Georgia, serif" font-size="24" fill="#ffffff" fill-opacity="0.65">beaker12.github.io/llmatlas · Stuart W. Parkhurst</text>
+</svg>

@@ -49,6 +49,8 @@ sphinx:
   recursive_update: true
   extra_extensions:
     - sphinxext.opengraph
+  local_extensions:
+    social_root: _ext
   config:
     html_show_sourcelink: false
     bibtex_reference_style: author_year
@@ -59,6 +61,13 @@ sphinx:
     # so the preamble below stops the LaTeX counters from restarting at each chapter.
     numfig_secnum_depth: 0
     ogp_site_url: "https://beaker12.github.io/llmatlas/"
+    ogp_site_name: "LLM Atlas"
+    ogp_image: "https://beaker12.github.io/llmatlas/_static/og-card.png"
+    ogp_image_alt: "LLM Atlas: A Guide to Large Language Models"
+    ogp_custom_meta_tags:
+      - '<meta property="og:image:width" content="1200" />'
+      - '<meta property="og:image:height" content="630" />'
+      - '<meta name="twitter:card" content="summary_large_image" />'
     ogp_social_cards:
       enable: false
     latex_elements:
